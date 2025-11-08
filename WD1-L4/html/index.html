@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cafe Artisano</title>
+  <link rel="stylesheet" href="../css/index-style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container">
+      <h1>Cafe Artisano</h1>
+      <nav>
+        <ul>
+          <li><a href="../html/index.html">HOME</a></li>
+          <li><a href="../html/product.html">PRODUCT</a></li>
+          <li><a href="#">ABOUT</a></li>
+          <li><a href="#">CONTACT</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero_small">
+    <h2>Our Best Products</h2>
+  </section>
+
+  <!-- PAGE LAYOUT (80% main, 20% aside) -->
+  <div class="page-layout">
+    <!-- ASIDE (CART) -->
+    <aside>
+      <h3>🛒 Your Cart</h3>
+      <div class="cart-content">
+        <p>No items in your cart yet.</p>
+      </div>
+      <div class="cart-total">
+        <p>Total: <strong>₱0.00</strong></p>
+        <button class="checkout-btn">Checkout</button>
+      </div>
+    </aside>
+
+    <!-- MAIN (PRODUCT LISTS) -->
+    <main>
+      <!-- ROW 1: COFFEE (Flex Layout) -->
+      <section class="product-section flex-row">
+        <h2 class="section-title">Coffee</h2>
+        <div class="gallery-flex">
+          <div class="cards">
+            <img src="../src/cafe-latte.jfif" alt="Cafe Latte">
+            <h3>Cafe Latte</h3>
+            <p class="price">₱150</p>
+            <button>Add to Cart</button>
+          </div>
+
+          <div class="cards">
+            <img src="../src/matcha-latte.jfif" alt="Matcha Coffee">
+            <h3>Matcha Coffee</h3>
+            <p class="price">₱200</p>
+            <button>Add to Cart</button>
+          </div>
+
+          <div class="cards">
+            <img src="../src/spanish-latte.jfif" alt="Spanish Latte">
+            <h3>Spanish Latte</h3>
+            <p class="price">₱180</p>
+            <button>Add to Cart</button>
+          </div>
+
+          <div class="cards">
+            <img src="../src/chocolate-drip.jfif" alt="Choco Nutella Drip">
+            <h3>Choco Nutella Drip</h3>
+            <p class="price">₱250</p>
+            <button>Add to Cart</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ROW 2: BREADS (Grid Layout) -->
+      <section class="product-section grid-row">
+        <h2 class="section-title">Breads</h2>
+        <div class="gallery-grid">
+          <div class="cards">
+            <img src="../src/croissants.jfif" alt="Croissant">
+            <h3>Croissant</h3>
+            <p class="price">₱150</p>
+            <button>Add to Cart</button>
+          </div>
+
+          <div class="cards">
+            <img src="../src/pandesal.jfif" alt="Pandesal">
+            <h3>Pandesal</h3>
+            <p class="price">₱10</p>
+            <button>Add to Cart</button>
+          </div>
+
+          <div class="cards">
+            <img src="../src/creamy-ensaymada.jfif" alt="Ensaymada">
+            <h3>Creamy Ensaymada</h3>
+            <p class="price">₱50</p>
+            <button>Add to Cart</button>
+          </div>
+
+          <div class="cards">
+            <img src="../src/garlic-bread.jfif" alt="Garlic Bread">
+            <h3>Garlic Bread</h3>
+            <p class="price">₱89</p>
+            <button>Add to Cart</button>
+          </div>
+        </div>
+      </section>
+
+<!-- SECTION FOR CONTACT US -->
+<section class="contact-section">
+  <h2>Contact Us</h2>
+  <div class="contact-container">
+    <div class="contact-info">
+      <p><strong>📍 Address:</strong> 143 Brew Street, Daldagan, Galimuyod, Ilocos Sur</p>
+      <p><strong>📞 Phone:</strong> +63 9658616921</p>
+      <p><strong>✉️ Email:</strong> cafeartisano@gmail.com</p>
+      <p><strong>🕒 Hours:</strong> Monday - Sunday | 7:00 AM - 9:00 PM</p>
+    </div>
+
+    <div class="contact-form">
+      <form>
+        <p>Please fill out this form for your personal concers, suggestions, or reservations:<br> </p>
+        <label for="name">Full Name:</label><br>
+        <input type="text" id="name" name="name" placeholder="Your name" required><br>
+
+        <label for="email">Email Address:</label><br>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required><br>
+
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="message" rows="4" placeholder="Your message..." required></textarea><br>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION FOR ABOUT US -->
+<section class="about-section">
+  <h2>About Us</h2>
+  <div class="about-container">
+    <div class="about-text">
+      <p>
+        <strong>Cafe Artisano</strong> started as a small local coffee stall, 
+        serving freshly brewed coffee and homemade pastries (Locally and Internationally inspired pastries) made with passion. 
+        Our mission is to connect people through the sweet scent of coffee 
+        and the warmth of freshly baked bread.
+      </p>
+      <p>
+        We take pride in using locally sourced beans and ingredients to support 
+        our farmers and community. Visit us, relax, and enjoy the cozy ambiance 
+        that feels just like home.
+      </p>
+    </div>
+  </div>
+</section>
+
+    </main>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Cafe Artisano | Crafted with ☕ & 🍞</p>
+  </footer>
+</body>
+</html>
